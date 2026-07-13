@@ -665,6 +665,7 @@ static void configure_attribute_reporting (void){
 
 	memset(&reporting_info, 0, sizeof(reporting_info));
 	reporting_info.direction = ZB_ZCL_CONFIGURE_REPORTING_SEND_REPORT;
+	reporting_info.manuf_code = ZB_ZCL_NON_MANUFACTURER_SPECIFIC;
 	reporting_info.ep = SOURCE_ENDPOINT;
 	reporting_info.cluster_id = ZB_ZCL_CLUSTER_ID_TEMP_MEASUREMENT;
 	reporting_info.cluster_role = ZB_ZCL_CLUSTER_SERVER_ROLE;
@@ -687,6 +688,7 @@ static void configure_attribute_reporting (void){
 
 	memset(&reporting_info, 0, sizeof(reporting_info));
 	reporting_info.direction = ZB_ZCL_CONFIGURE_REPORTING_SEND_REPORT;
+	reporting_info.manuf_code = ZB_ZCL_NON_MANUFACTURER_SPECIFIC;
 	reporting_info.ep = SOURCE_ENDPOINT;
 	reporting_info.cluster_id = ZB_ZCL_CLUSTER_ID_REL_HUMIDITY_MEASUREMENT;
 	reporting_info.cluster_role = ZB_ZCL_CLUSTER_SERVER_ROLE;
@@ -709,6 +711,7 @@ static void configure_attribute_reporting (void){
 
 	memset(&reporting_info, 0, sizeof(reporting_info));
 	reporting_info.direction = ZB_ZCL_CONFIGURE_REPORTING_SEND_REPORT;
+	reporting_info.manuf_code = ZB_ZCL_NON_MANUFACTURER_SPECIFIC;
 	reporting_info.ep = SOURCE_ENDPOINT;
 	reporting_info.cluster_id = ZB_ZCL_CLUSTER_ID_ILLUMINANCE_MEASUREMENT;
 	reporting_info.cluster_role = ZB_ZCL_CLUSTER_SERVER_ROLE;
@@ -731,6 +734,7 @@ static void configure_attribute_reporting (void){
 
 	memset(&reporting_info, 0, sizeof(reporting_info));
 	reporting_info.direction = ZB_ZCL_CONFIGURE_REPORTING_SEND_REPORT;
+	reporting_info.manuf_code = ZB_ZCL_NON_MANUFACTURER_SPECIFIC;
 	reporting_info.ep = SOURCE_ENDPOINT;
 	reporting_info.cluster_id = ZB_ZCL_CLUSTER_ID_POWER_CONFIG;
 	reporting_info.cluster_role = ZB_ZCL_CLUSTER_SERVER_ROLE;
